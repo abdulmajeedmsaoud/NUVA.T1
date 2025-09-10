@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUVA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header with Primary Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Hamburger Menu (Mobile Only) -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Brand Area -->
+            <div class="brand">
+                <div class="logo">
+                    <div class="logo-circle">
+                        <img src="/favicon.ico" alt="logo" width="40px" height="px">
+                    </div>
+                </div>
+                <span class="brand-name">NUVA</span>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="navLinks">
+                <a href="/index.html">Home</a>
+                <a href="/services.html">Services</a>
+                <a href="/about.html">About</a>
+                <a href="/contact.html">Contact</a>
+            </nav>
+
+            <!-- Dropdown Menu -->
+            <div class="dropdown">
+                <button class="dropdown-toggle" id="dropdownToggle" aria-label="Menu options">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="dropdown-menu" id="dropdownMenu">
+                    <a href="#" id="accountLink">Account</a>
+                    <a href="/Tiste/contact.html">Contact</a>
+                    <div class="settings-item" id="settingsItem">
+                        Settings
+                        <div class="settings-submenu" id="settingsSubmenu">
+                            <div class="theme-switch">
+                                <label for="themeToggle">Dark Mode</label>
+                                <input type="checkbox" id="themeToggle" checked>
+                                <span class="slider"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sign In Button -->
+            <a href="form.html" class="signin-btn">Sign In</a>
+        </div>
+    </header>
+
+    <!-- Secondary Navigation -->
+    <nav class="secondary-nav">
+        <div class="secondary-nav-container">
+            <a href="#article1" class="smooth-scroll">Section 1</a>
+            <a href="#article2" class="smooth-scroll">Section 2</a>
+            <a href="#article3" class="smooth-scroll">Section 3</a>
+        </div>
+    </nav>
+    <!-- Main Layout Container -->
+    <div class="layout-container">
+        <!-- Main Content -->
+        <main class="main-content">
+            <h1>NUVA</h1>
+            <article id="article1" class="article">
+                <h1>NUVA</h1>
+                <h2>Advanced AI Solutions</h2>
+                <p>Transform your business with cutting-edge artificial intelligence technology designed for the future.</p>
+                
+                <section class="section">
+                    <h3>Machine Learning Excellence</h3>
+                    <p>Our proprietary ML algorithms deliver unprecedented accuracy and performance across all industries. From predictive analytics to natural language processing, we provide solutions that adapt and evolve with your business needs.</p>
+                </section>
+                
+                <section class="section">
+                    <h3>Neural Network Architecture</h3>
+                    <p>Built on advanced neural networks that process complex data patterns with remarkable efficiency. Our systems learn continuously, improving decision-making capabilities and delivering insights that drive innovation.</p>
+                </section>
+            </article>
+
+            <article id="article2" class="article">
+                <h2>Cloud Infrastructure</h2>
+                <p>Scalable, secure, and reliable cloud solutions that power global enterprises.</p>
+                
+                <section class="section">
+                    <h3>Global Network</h3>
+                    <p>Our worldwide infrastructure ensures 99.9% uptime with lightning-fast response times across all continents. Advanced load balancing and redundancy systems guarantee your applications remain available when you need them most.</p>
+                </section>
+
+                <div class="highlight-box">
+                    <h4>Performance Metrics</h4>
+                    <div class="metrics">
+                        <div class="metric">
+                            <span class="number">99.9%</span>
+                            <span class="label">Uptime</span>
+                        </div>
+                        <div class="metric">
+                            <span class="number">&lt;50ms</span>
+                            <span class="label">Latency</span>
+                        </div>
+                        <div class="metric">
+                            <span class="number">24/7</span>
+                            <span class="label">Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="section">
+                    <h3>Security First</h3>
+                    <p>Enterprise-grade security with end-to-end encryption, multi-factor authentication, and compliance with international standards including SOC 2, ISO 27001, and GDPR.</p>
+                </section>
+            </article>
+
+            <article id="article3" class="article">
+                <h2>Innovation Labs</h2>
+                <p>Research and development at the forefront of technological advancement.</p>
+                
+                <section class="section">
+                    <h3>Quantum Computing</h3>
+                    <p>Exploring the next frontier of computational power with quantum algorithms that solve previously impossible problems in cryptography, optimization, and scientific simulation.</p>
+                </section>
+                
+                <section class="section">
+                    <h3>Blockchain Technology</h3>
+                    <p>Developing decentralized solutions that ensure transparency, security, and trust in digital transactions across various industries.</p>
+                    
+                    <div class="tech-showcase">
+                        <h4>Core Technologies</h4>
+                        <div class="tech-grid">
+                            <span class="tech-tag">Smart Contracts</span>
+                            <span class="tech-tag">DeFi Protocols</span>
+                            <span class="tech-tag">NFT Platforms</span>
+                            <span class="tech-tag">Cross-chain Bridges</span>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="section">
+                    <h3>Sustainable Computing</h3>
+                    <p>Leading the industry in green technology with carbon-neutral data centers powered by renewable energy sources and innovative cooling solutions that reduce environmental impact.</p>
+                </section>
+            </article>
+        </main>
+
+        <!-- Cards Column -->
+        <div class="cards-column">
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h3>Launch Faster</h3>
+                <p>Deploy applications with zero downtime using our automated CI/CD pipeline and containerized architecture.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🔐</div>
+                <h3>Enterprise Security</h3>
+                <p>Advanced threat detection and prevention with real-time monitoring and automated response systems.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3>Analytics Dashboard</h3>
+                <p>Comprehensive insights with customizable dashboards and real-time data visualization tools.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Performance</h3>
+                <p>Optimized for speed with edge computing and intelligent caching that delivers millisecond response times.</p>
+            </div>
+        </div>
+
+        <!-- Aside (Right Sidebar) -->
+        <aside class="aside" id="asideContent">
+            <div class="aside-top">
+                <h3>Latest Updates</h3>
+                <p>Stay informed with the latest developments in technology and innovation.</p>
+            </div>
+
+            <article class="aside-article">
+                <h4>Article 4: Future Trends</h4>
+                <section>
+                    <h5>Emerging Technologies</h5>
+                    <p>Discover the technologies that will shape the next decade, from augmented reality to edge AI and beyond.</p>
+                    <ul>
+                        <li>Extended Reality (XR) platforms</li>
+                        <li>6G wireless networks</li>
+                        <li>Neuromorphic computing</li>
+                        <li>Digital twins</li>
+                    </ul>
+                </section>
+            </article>
+
+            <div class="aside-bottom">
+                <h4>Quick Links</h4>
+                <div class="quick-links">
+                    <a href="#documentation">Documentation</a>
+                    <a href="#support">Support Center</a>
+                    <a href="#community">Community</a>
+                    <a href="#downloads">Downloads</a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Account Panel (Hidden by default) -->
+        <div class="account-panel" id="accountPanel">
+            <button class="back-button" id="backButton">← Back</button>
+            <div class="account-content">
+                <h3>Account Management</h3>
+                <div class="account-section">
+                    <h4>Profile Information</h4>
+                    <div class="profile-item">
+                        <label>Username:</label>
+                        <span>developer@nuva.tech</span>
+                    </div>
+                    <div class="profile-item">
+                        <label>Plan:</label>
+                        <span>Enterprise Pro</span>
+                    </div>
+                    <div class="profile-item">
+                        <label>Status:</label>
+                        <span class="status-active">Active</span>
+                    </div>
+                </div>
+                
+                <div class="account-section">
+                    <h4>Usage Statistics</h4>
+                    <div class="usage-stats">
+                        <div class="stat">
+                            <span class="stat-label">API Calls</span>
+                            <span class="stat-value">1,247,892</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Storage Used</span>
+                            <span class="stat-value">847 GB</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Active Projects</span>
+                            <span class="stat-value">23</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="account-actions">
+                    <button class="btn-primary">Upgrade Plan</button>
+                    <button class="btn-secondary">View Billing</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-circle">N</div>
+                </div>
+                <span class="brand-name">NUVA</span>
+                <p>Advanced Technology Solutions</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Products</h4>
+                    <a href="#">Cloud Platform</a>
+                    <a href="#">AI Services</a>
+                    <a href="#">Analytics</a>
+                    <a href="#">Security</a>
+                </div>
+                
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">News</a>
+                    <a href="#">Contact</a>
+                </div>
+                
+                <div class="link-group">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Support</a>
+                    <a href="#">Community</a>
+                    <a href="#">Blog</a>
+                </div>
+            </div>
+            
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 NUVA Technology. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/05d591df32.js" crossorigin="anonymous"></script>
+</body>
+</html>

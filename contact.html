@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - NUVA Technology</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Contact page specific styles */
+        .contact-hero {
+            background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+            padding: var(--space-3xl) 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .contact-hero h1 {
+            font-size: var(--font-size-4xl);
+            margin-bottom: var(--space-md);
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .contact-hero p {
+            font-size: var(--font-size-lg);
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+        
+        .contact-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--space-3xl) var(--space-lg);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-3xl);
+        }
+        
+        .contact-form-section h2 {
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--space-lg);
+            color: var(--text-primary);
+        }
+        
+        .contact-form {
+            background: var(--card-bg);
+            padding: var(--space-2xl);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-md);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .form-group {
+            margin-bottom: var(--space-lg);
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: var(--space-sm);
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+        
+        .form-input,
+        .form-textarea,
+        .form-select {
+            width: 100%;
+            padding: var(--space-md);
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-size: var(--font-size-base);
+            font-family: inherit;
+            transition: all var(--transition-fast);
+        }
+        
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-input:focus,
+        .form-textarea:focus,
+        .form-select:focus {
+            outline: none;
+            border-color: var(--accent-green);
+            box-shadow: 0 0 0 3px rgba(0, 255, 136, 0.1);
+        }
+        
+        .contact-info h2 {
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--space-lg);
+            color: var(--text-primary);
+        }
+        
+        .info-cards {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-lg);
+        }
+        
+        .info-card {
+            background: var(--card-bg);
+            padding: var(--space-xl);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+            transition: all var(--transition-normal);
+        }
+        
+        .info-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+        }
+        
+        .info-card-icon {
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--space-md);
+        }
+        
+        .info-card h3 {
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--space-sm);
+            color: var(--accent-green);
+        }
+        
+        .info-card p {
+            color: var(--text-secondary);
+            margin-bottom: var(--space-sm);
+        }
+        
+        .info-card a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all var(--transition-fast);
+        }
+        
+        .info-card a:hover {
+            color: var(--accent-green);
+        }
+        
+        .back-link {
+            position: fixed;
+            top: var(--space-lg);
+            left: var(--space-lg);
+            color: var(--text-secondary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            padding: var(--space-sm) var(--space-md);
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            font-size: var(--font-size-sm);
+            transition: all var(--transition-fast);
+            z-index: 100;
+        }
+        
+        .back-link:hover {
+            color: var(--accent-green);
+            background: var(--hover-bg);
+            transform: translateX(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: var(--space-2xl);
+                padding: var(--space-xl) var(--space-md);
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-hero h1 {
+                font-size: var(--font-size-3xl);
+            }
+            
+            .contact-hero {
+                padding: var(--space-2xl) var(--space-md);
+            }
+            
+            .back-link {
+                position: static;
+                margin: var(--space-lg) var(--space-md) 0;
+                align-self: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-link">
+        ← Back to Home
+    </a>
+    
+    <div class="contact-hero">
+        <h1>Get in Touch</h1>
+        <p>Ready to transform your business with cutting-edge technology? Our team of experts is here to help you navigate the future of innovation.</p>
+    </div>
+    
+    <div class="contact-content" id="contact">
+        <div class="contact-form-section">
+            <h2>Send us a Message</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" class="form-input" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-input" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" class="form-input">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" class="form-select" required>
+                        <option value="">Select a topic</option>
+                        <option value="sales">Sales Inquiry</option>
+                        <option value="support">Technical Support</option>
+                        <option value="partnership">Partnership</option>
+                        <option value="general">General Question</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="form-textarea" placeholder="Tell us about your project or question..." required></textarea>
+                </div>
+                
+                <button type="submit" class="form-submit">
+                    Send Message
+                </button>
+            </form>
+        </div>
+        
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+            <div class="info-cards">
+                <div class="info-card">
+                    <div class="info-card-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>Get in touch via email</p>
+                    <a href="mailto:contact@nuva.tech">contact@nuva.tech</a>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-icon">📱</div>
+                    <h3>Phone</h3>
+                    <p>Speak with our team</p>
+                    <a href="tel:+1-555-NUVA-TECH">+1 (555) NUVA-TECH</a>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-icon">🏢</div>
+                    <h3>Office</h3>
+                    <p>Visit us in person</p>
+                    <address>
+                        123 Tech Plaza<br>
+                        Innovation District<br>
+                        San Francisco, CA 94105
+                    </address>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-icon">💬</div>
+                    <h3>Live Chat</h3>
+                    <p>Available 24/7</p>
+                    <a href="#" onclick="openChat()">Start Chat</a>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-card-icon">📚</div>
+                    <h3>Support Center</h3>
+                    <p>Find answers & resources</p>
+                    <a href="#" target="_blank">Visit Help Center</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Theme support for contact page
+        const savedTheme = localStorage.getItem('nuva-theme') || 'dark';
+        if (savedTheme === 'light') {
+            document.body.classList.add('light-mode');
+        }
+        
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(e.target);
+            const firstName = document.getElementById('firstName').value;
+            const lastName = document.getElementById('lastName').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            if (firstName && lastName && email && subject && message) {
+                const submitBtn = document.querySelector('.form-submit');
+                const originalText = submitBtn.textContent;
+                
+                submitBtn.textContent = 'Sending...';
+                submitBtn.disabled = true;
+                
+                // Simulate form submission
+                setTimeout(() => {
+                    alert('Thank you for your message!\nWe\'ll get back to you within 24 hours.');
+                    e.target.reset();
+                    submitBtn.textContent = originalText;
+                    submitBtn.disabled = false;
+                }, 2000);
+            }
+        });
+        
+        // Form validation
+        const inputs = document.querySelectorAll('.form-input, .form-textarea, .form-select');
+        inputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                if (this.required && !this.value.trim()) {
+                    this.style.borderColor = 'var(--accent-orange)';
+                } else {
+                    this.style.borderColor = 'var(--border-color)';
+                }
+            });
+            
+            input.addEventListener('input', function() {
+                if (this.style.borderColor === 'var(--accent-orange)' && this.value.trim()) {
+                    this.style.borderColor = 'var(--border-color)';
+                }
+            });
+        });
+        
+        // Live chat simulation
+        function openChat() {
+            alert('Live chat feature would open here!\nFor demo purposes: chat@nuva.tech');
+        }
+        
+        // Animate cards on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const cardObserver = new IntersectionObserver(function(entries) {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.info-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            cardObserver.observe(card);
+        });
+    </script>
+</body>
+</html>
